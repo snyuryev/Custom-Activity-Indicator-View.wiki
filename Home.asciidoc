@@ -1,0 +1,9 @@
+Welcome to the Custom-Activity-Indicator-View wiki!
+
+Displays an element that provides user feedback on the progress of a task or process with an unknown duration. As long as the task or process continues, the activity indicator spins. A user does not interact with an activity indicator.
+
+It is very similar with UIActivityIndicatorView. Custom Activity Indicator View is subclass of UIView.
+
+
+
+
